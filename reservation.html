@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservations | Lunea Spa & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sidebar">
+
+        <div class="logo">
+            <h1>LUNEA</h1>
+            <p>SPA & WELLNESS</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="spa-map.html">Spa Map</a></li>
+                <li><a href="spa.html">Spa & Wellness</a></li>
+                <li><a href="massage.html">Massage</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="pool.html">Swimming Pool</a></li>
+                <li><a href="hammam.html">Turkish Bath & Sauna</a></li>
+                <li><a href="jacuzzi.html">Jacuzzi</a></li>
+                <li><a href="package.html">Create Your Package</a></li>
+                <li><a href="reservation.html" class="active">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="about-intro">
+
+            <p class="subtitle">BOOK YOUR VISIT</p>
+
+            <h2>Reservations</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Fill in the form below and our team will contact you to confirm your reservation.
+            </p>
+
+        </section>
+
+        <section class="form-section">
+
+            <form class="lunea-form" id="reservationForm">
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="resName">Full name</label>
+                        <input type="text" id="resName" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="resPhone">Phone</label>
+                        <input type="tel" id="resPhone" required>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="resEmail">Email</label>
+                        <input type="email" id="resEmail" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="resService">Service</label>
+                        <select id="resService" required>
+                            <option value="">Choose a service</option>
+                            <option value="massage">Massage</option>
+                            <option value="yoga">Yoga</option>
+                            <option value="pool">Swimming Pool & Jacuzzi</option>
+                            <option value="hammam">Turkish Bath & Sauna</option>
+                            <option value="daypass">Day Pass</option>
+                            <option value="package">My Custom Package</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-field">
+                        <label for="resDate">Date</label>
+                        <input type="date" id="resDate" required>
+                    </div>
+                    <div class="form-field">
+                        <label for="resTime">Time</label>
+                        <select id="resTime" required>
+                            <option value="">Choose a time</option>
+                            <option>10:00</option>
+                            <option>12:00</option>
+                            <option>14:00</option>
+                            <option>16:00</option>
+                            <option>18:00</option>
+                            <option>20:00</option>
+                        </select>
+                    </div>
+                    <div class="form-field form-field-small">
+                        <label for="resGuests">Guests</label>
+                        <input type="number" id="resGuests" min="1" max="6" value="1" required>
+                    </div>
+                </div>
+
+                <div class="form-field">
+                    <label for="resNote">Notes (optional)</label>
+                    <textarea id="resNote" rows="4" placeholder="Allergies, preferred therapist, special occasions..."></textarea>
+                </div>
+
+                <button type="submit" class="explore-button">Send Reservation</button>
+
+            </form>
+
+            <div class="form-success" id="reservationSuccess" hidden>
+                <p class="subtitle">THANK YOU</p>
+                <h3>Your request has been received.</h3>
+                <p id="reservationSummary"></p>
+                <p>Our team will call you within 24 hours to confirm.</p>
+            </div>
+
+        </section>
+
+        <section class="info-bar">
+
+            <div>
+                <p class="subtitle">PHONE</p>
+                <p>+90 212 555 00 00</p>
+            </div>
+            <div>
+                <p class="subtitle">CANCELLATION</p>
+                <p>Free up to 24 hours before</p>
+            </div>
+            <div>
+                <p class="subtitle">PLEASE ARRIVE</p>
+                <p>15 minutes early</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lunea Spa & Wellness</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

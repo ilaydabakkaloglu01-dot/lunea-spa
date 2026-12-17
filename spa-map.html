@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spa Map | Lunea Spa & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sidebar">
+
+        <div class="logo">
+            <h1>LUNEA</h1>
+            <p>SPA & WELLNESS</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="spa-map.html" class="active">Spa Map</a></li>
+                <li><a href="spa.html">Spa & Wellness</a></li>
+                <li><a href="massage.html">Massage</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="pool.html">Swimming Pool</a></li>
+                <li><a href="hammam.html">Turkish Bath & Sauna</a></li>
+                <li><a href="jacuzzi.html">Jacuzzi</a></li>
+                <li><a href="package.html">Create Your Package</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="map-intro">
+
+            <p class="subtitle">FIND YOUR WAY</p>
+
+            <h2>Spa Map</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Hover over an area to see its name, and click
+                to learn more about each space at Lunea.
+            </p>
+
+        </section>
+
+        <section class="map-section">
+
+            <div class="map-layout">
+
+                <div class="map-wrap">
+
+                    <svg class="spa-map" viewBox="0 0 1000 660"
+                         role="img" aria-label="Floor plan of Lunea Spa & Wellness">
+
+                        <!-- Outer walls -->
+                        <rect class="map-building" x="30" y="30" width="940" height="570" rx="14"/>
+
+                        <!-- Yoga Studio -->
+                        <g class="zone" data-zone="yoga" tabindex="0" role="button" aria-label="Yoga Studio">
+                            <rect x="50" y="50" width="310" height="200" rx="8"/>
+                            <circle class="zone-icon" cx="205" cy="130" r="22"/>
+                            <text x="205" y="195">Yoga Studio</text>
+                        </g>
+
+                        <!-- Massage Rooms -->
+                        <g class="zone" data-zone="massage" tabindex="0" role="button" aria-label="Massage Rooms">
+                            <rect x="50" y="270" width="310" height="170" rx="8"/>
+                            <line class="zone-divider" x1="153" y1="270" x2="153" y2="380"/>
+                            <line class="zone-divider" x1="256" y1="270" x2="256" y2="380"/>
+                            <text x="205" y="418">Massage Rooms</text>
+                        </g>
+
+                        <!-- Changing Rooms -->
+                        <g class="zone" data-zone="changing" tabindex="0" role="button" aria-label="Changing Rooms">
+                            <rect x="50" y="460" width="310" height="120" rx="8"/>
+                            <text x="205" y="526">Changing Rooms</text>
+                        </g>
+
+                        <!-- Swimming Pool -->
+                        <g class="zone zone-water" data-zone="pool" tabindex="0" role="button" aria-label="Swimming Pool">
+                            <rect x="380" y="50" width="360" height="270" rx="8"/>
+                            <rect class="pool-water" x="410" y="80" width="300" height="180" rx="30"/>
+                            <path class="pool-wave" d="M440 150 q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+                            <path class="pool-wave" d="M440 190 q20 -12 40 0 t40 0 t40 0 t40 0 t40 0 t40 0"/>
+                            <text x="560" y="295">Swimming Pool</text>
+                        </g>
+
+                        <!-- Jacuzzi -->
+                        <g class="zone zone-water" data-zone="jacuzzi" tabindex="0" role="button" aria-label="Jacuzzi">
+                            <rect x="760" y="50" width="190" height="130" rx="8"/>
+                            <circle class="pool-water" cx="855" cy="102" r="34"/>
+                            <text x="855" y="164">Jacuzzi</text>
+                        </g>
+
+                        <!-- Sauna -->
+                        <g class="zone" data-zone="sauna" tabindex="0" role="button" aria-label="Sauna">
+                            <rect x="760" y="200" width="190" height="120" rx="8"/>
+                            <text x="855" y="266">Sauna</text>
+                        </g>
+
+                        <!-- Turkish Bath -->
+                        <g class="zone" data-zone="hammam" tabindex="0" role="button" aria-label="Turkish Bath">
+                            <rect x="760" y="340" width="190" height="240" rx="8"/>
+                            <circle class="zone-icon" cx="855" cy="440" r="45"/>
+                            <text x="855" y="540">Turkish Bath</text>
+                        </g>
+
+                        <!-- Relaxation Area -->
+                        <g class="zone" data-zone="lounge" tabindex="0" role="button" aria-label="Relaxation Area">
+                            <rect x="380" y="340" width="360" height="140" rx="8"/>
+                            <text x="560" y="416">Relaxation Area</text>
+                        </g>
+
+                        <!-- Reception -->
+                        <g class="zone" data-zone="reception" tabindex="0" role="button" aria-label="Reception">
+                            <rect x="380" y="500" width="360" height="80" rx="8"/>
+                            <text x="560" y="546">Reception</text>
+                        </g>
+
+                        <!-- Entrance -->
+                        <rect class="map-door" x="520" y="594" width="80" height="12"/>
+                        <text class="map-entrance" x="560" y="636">ENTRANCE</text>
+
+                    </svg>
+
+                    <div class="map-tooltip" id="mapTooltip" aria-hidden="true"></div>
+
+                </div>
+
+                <aside class="map-panel" id="mapPanel" aria-live="polite">
+
+                    <div class="map-panel-empty" id="mapPanelEmpty">
+                        <p class="subtitle">SELECT AN AREA</p>
+                        <p>Click any space on the map to see details here.</p>
+                    </div>
+
+                    <div class="map-panel-content" id="mapPanelContent" hidden>
+                        <img id="mapPanelImg" src="" alt="">
+                        <div class="map-panel-text">
+                            <p class="subtitle" id="mapPanelTag"></p>
+                            <h3 id="mapPanelTitle"></h3>
+                            <p id="mapPanelDesc"></p>
+                            <p class="map-panel-hours" id="mapPanelHours"></p>
+                        </div>
+                    </div>
+
+                </aside>
+
+            </div>
+
+            <div class="map-legend" id="mapLegend"></div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lunea Spa & Wellness</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

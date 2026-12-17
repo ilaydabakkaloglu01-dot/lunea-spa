@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | Lunea Spa & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sidebar">
+
+        <div class="logo">
+            <h1>LUNEA</h1>
+            <p>SPA & WELLNESS</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="spa-map.html">Spa Map</a></li>
+                <li><a href="spa.html">Spa & Wellness</a></li>
+                <li><a href="massage.html">Massage</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="pool.html">Swimming Pool</a></li>
+                <li><a href="hammam.html">Turkish Bath & Sauna</a></li>
+                <li><a href="jacuzzi.html">Jacuzzi</a></li>
+                <li><a href="package.html">Create Your Package</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="about-intro">
+
+            <p class="subtitle">A LOOK INSIDE</p>
+
+            <h2>Gallery</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Take a quiet walk through Lunea. Click any photo to see it larger.
+            </p>
+
+        </section>
+
+        <section class="gallery-section">
+
+            <div class="gallery-grid">
+
+                <button type="button" class="gallery-item" data-src="images/exterior.jpg" data-caption="Lunea Exterior">
+                    <img src="images/exterior.jpg" alt="Lunea Exterior">
+                    <span>Lunea Exterior</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/reception.jpg" data-caption="Reception">
+                    <img src="images/reception.jpg" alt="Reception">
+                    <span>Reception</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/pool.jpg" data-caption="Swimming Pool">
+                    <img src="images/pool.jpg" alt="Swimming Pool">
+                    <span>Swimming Pool</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/massage.jpg" data-caption="Massage Room">
+                    <img src="images/massage.jpg" alt="Massage Room">
+                    <span>Massage Room</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/yoga.jpg" data-caption="Yoga Studio">
+                    <img src="images/yoga.jpg" alt="Yoga Studio">
+                    <span>Yoga Studio</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/hammam.jpg" data-caption="Turkish Bath">
+                    <img src="images/hammam.jpg" alt="Turkish Bath">
+                    <span>Turkish Bath</span>
+                </button>
+                <button type="button" class="gallery-item" data-src="images/lounge.jpg" data-caption="Relaxation Area">
+                    <img src="images/lounge.jpg" alt="Relaxation Area">
+                    <span>Relaxation Area</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <div class="lightbox" id="lightbox" hidden>
+            <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+            <img id="lightboxImg" src="" alt="">
+            <p id="lightboxCaption"></p>
+        </div>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lunea Spa & Wellness</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

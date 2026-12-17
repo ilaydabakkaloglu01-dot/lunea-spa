@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Lunea Spa & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sidebar">
+
+        <div class="logo">
+            <h1>LUNEA</h1>
+            <p>SPA & WELLNESS</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="spa-map.html">Spa Map</a></li>
+                <li><a href="spa.html">Spa & Wellness</a></li>
+                <li><a href="massage.html">Massage</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="pool.html">Swimming Pool</a></li>
+                <li><a href="hammam.html">Turkish Bath & Sauna</a></li>
+                <li><a href="jacuzzi.html">Jacuzzi</a></li>
+                <li><a href="package.html">Create Your Package</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="about-intro">
+
+            <p class="subtitle">GET IN TOUCH</p>
+
+            <h2>Contact</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                We would love to hear from you. Visit us, call us or send us a message.
+            </p>
+
+        </section>
+
+        <section class="contact-section">
+
+            <div class="contact-info">
+
+                <div class="contact-block">
+                    <p class="subtitle">ADDRESS</p>
+                    <p>Lunea Spa & Wellness<br>Example Street No. 12<br>Istanbul, Türkiye</p>
+                </div>
+
+                <div class="contact-block">
+                    <p class="subtitle">PHONE</p>
+                    <p>+90 212 555 00 00</p>
+                </div>
+
+                <div class="contact-block">
+                    <p class="subtitle">EMAIL</p>
+                    <p>hello@lunea-spa.com</p>
+                </div>
+
+                <div class="contact-block">
+                    <p class="subtitle">OPENING HOURS</p>
+                    <p>Monday - Sunday<br>09:00 - 22:00</p>
+                </div>
+
+            </div>
+
+            <div>
+
+                <form class="lunea-form" id="contactForm">
+
+                    <div class="form-field">
+                        <label for="conName">Name</label>
+                        <input type="text" id="conName" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="conEmail">Email</label>
+                        <input type="email" id="conEmail" required>
+                    </div>
+
+                    <div class="form-field">
+                        <label for="conMessage">Message</label>
+                        <textarea id="conMessage" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="explore-button">Send Message</button>
+
+                </form>
+
+                <div class="form-success" id="contactSuccess" hidden>
+                    <p class="subtitle">THANK YOU</p>
+                    <h3>Your message has been sent.</h3>
+                    <p>We will get back to you as soon as possible.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lunea Spa & Wellness</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

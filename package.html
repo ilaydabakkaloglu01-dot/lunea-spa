@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Your Package | Lunea Spa & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="sidebar">
+
+        <div class="logo">
+            <h1>LUNEA</h1>
+            <p>SPA & WELLNESS</p>
+        </div>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="spa-map.html">Spa Map</a></li>
+                <li><a href="spa.html">Spa & Wellness</a></li>
+                <li><a href="massage.html">Massage</a></li>
+                <li><a href="yoga.html">Yoga</a></li>
+                <li><a href="pool.html">Swimming Pool</a></li>
+                <li><a href="hammam.html">Turkish Bath & Sauna</a></li>
+                <li><a href="jacuzzi.html">Jacuzzi</a></li>
+                <li><a href="package.html" class="active">Create Your Package</a></li>
+                <li><a href="reservation.html">Reservations</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <section class="about-intro">
+
+            <p class="subtitle">MADE FOR YOU</p>
+
+            <h2>Create Your Package</h2>
+
+            <div class="gold-line"></div>
+
+            <p>
+                Choose the experiences you would like and we will calculate your package price instantly.
+            </p>
+            <p>
+                Packages with 3 or more services receive a 10% discount.
+            </p>
+
+        </section>
+
+        <section class="package-section">
+
+            <div class="package-layout">
+
+                <form class="package-options" id="packageForm">
+
+                    <label class="package-item">
+                        <input type="checkbox" value="pool" data-price="700" data-name="Swimming Pool & Jacuzzi">
+                        <span class="package-name">Swimming Pool & Jacuzzi</span>
+                        <span class="package-price">₺700</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="sauna" data-price="600" data-name="Sauna">
+                        <span class="package-name">Sauna</span>
+                        <span class="package-price">₺600</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="hammam" data-price="1300" data-name="Traditional Hammam">
+                        <span class="package-name">Traditional Hammam</span>
+                        <span class="package-price">₺1,300</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="massage" data-price="1500" data-name="Relaxing Massage (50 min)">
+                        <span class="package-name">Relaxing Massage (50 min)</span>
+                        <span class="package-price">₺1,500</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="aroma" data-price="1800" data-name="Aromatherapy Massage (60 min)">
+                        <span class="package-name">Aromatherapy Massage (60 min)</span>
+                        <span class="package-price">₺1,800</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="yoga" data-price="450" data-name="Yoga Class">
+                        <span class="package-name">Yoga Class</span>
+                        <span class="package-price">₺450</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="facial" data-price="1200" data-name="Facial Treatment">
+                        <span class="package-name">Facial Treatment</span>
+                        <span class="package-price">₺1,200</span>
+                    </label>
+
+                    <label class="package-item">
+                        <input type="checkbox" value="lunch" data-price="650" data-name="Healthy Lunch">
+                        <span class="package-name">Healthy Lunch</span>
+                        <span class="package-price">₺650</span>
+                    </label>
+
+                    <div class="package-guests">
+                        <label for="packageGuests">Number of guests</label>
+                        <select id="packageGuests">
+                            <option value="1">1 guest</option>
+                            <option value="2">2 guests</option>
+                            <option value="3">3 guests</option>
+                            <option value="4">4 guests</option>
+                        </select>
+                    </div>
+
+                </form>
+
+                <aside class="package-summary">
+
+                    <p class="subtitle">YOUR PACKAGE</p>
+
+                    <ul id="packageList">
+                        <li class="package-empty">No services selected yet.</li>
+                    </ul>
+
+                    <div class="package-line">
+                        <span>Subtotal</span>
+                        <span id="packageSubtotal">₺0</span>
+                    </div>
+
+                    <div class="package-line" id="packageDiscountRow" hidden>
+                        <span>Discount (10%)</span>
+                        <span id="packageDiscount">-₺0</span>
+                    </div>
+
+                    <div class="package-line package-total">
+                        <span>Total</span>
+                        <span id="packageTotal">₺0</span>
+                    </div>
+
+                    <a href="reservation.html?service=package" class="explore-button" id="packageBook">
+                        Book This Package
+                    </a>
+
+                </aside>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Lunea Spa & Wellness</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
